@@ -1,9 +1,9 @@
 services:
   todoappdb:
-   build:
-  context: ./TodoApp
-  dockerfile: Dockerfile.db
-image: todoappdb:staging
+    build:
+      context: ./TodoApp
+      dockerfile: Dockerfile.db
+    image: todoappdb:staging
     environment:
       MARIADB_ROOT_PASSWORD: sekrit
       MARIADB_DATABASE: todo_db
