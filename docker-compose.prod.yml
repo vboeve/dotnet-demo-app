@@ -1,0 +1,11 @@
+services:
+  todoapp:
+    build:
+      context: ./TodoApp
+      dockerfile: Dockerfile
+    environment:
+      ConnectionStrings__TodoDb: "Server=192.0.2.20;Port=3306;Database=db1;User=${DB_USER};Password=${DB_PASSWORD};"
+      ASPNETCORE_ENVIRONMENT: Production
+    ports:
+      - "127.0.0.1:8081:8080"
+    restart: unless-stopped
